@@ -1,4 +1,4 @@
-These are the enchantments which add bow damage, they're based on flame, and have all the same price, xp price, etc., as flame. There are currently eight of these enchantments, you can not use multiple of them at the same time on a bow. They are described here:
+These are the enchantments which add bow damage, they're based on Flame, and have all the same price, xp price, etc., as Flame. There are currently eight of these enchantments, you can not use multiple of them at the same time on a bow. They are described here:
 
 ### Ender
 Channel the power of the mighty ender dragon's breath into whatever unhappy creatures your arrow hits. Damages hit entities dragon breath damage.

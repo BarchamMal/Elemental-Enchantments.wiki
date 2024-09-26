@@ -22,4 +22,4 @@ Poisoned blade ehh? Why on earth would this be an enchantment? It's just poison 
 Ever heard of a laughing sword? Well this one does. It laughs, screams, and shouts, every time you hit with it, breaking your enemies ear drums maybe, or at least giving them a dreadful headache. Damage enemies with sonic boom damage on hit.
 
 ### Wither Aspect
-Wither shmither! This guy is no joke... or he's a total joke... kinda black and white wouldn't you say? well, anyways, getting wither is no joke. Enchant your blade with this and it will wither anything it touches. Give hit entities the wither effect.
+Wither shmither! This guy is no joke... Or he's a total joke... Kinda black and white wouldn't you say? Well, anyways, getting wither is no joke. Enchant your blade with this and it will wither anything it touches. Give hit entities the wither effect.

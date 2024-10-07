@@ -42,4 +42,4 @@ Descriptions [here](https://github.com/BarchamMal/Elemental-Enchantments/wiki/Me
 - **Frost Walker**:
   - Wither Walker
 
-Descriptions [here]().
+Descriptions [here](https://github.com/BarchamMal/Elemental-Enchantments/wiki/Walker-Enchantments).

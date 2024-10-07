@@ -35,9 +35,9 @@ Descriptions [here]().
   - Holy Sword
   - Butchering
   - Nose Pick
-  - [2 more]()
+  - [2 more](https://github.com/BarchamMal/Elemental-Enchantments/wiki/Melee-Weapon-Banes)
 
-Descriptions [here]().
+Descriptions [here](https://github.com/BarchamMal/Elemental-Enchantments/wiki/Melee-Weapon-Banes).
 
 - **Frost Walker**:
   - Wither Walker
